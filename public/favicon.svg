@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0A0A0B" />
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#C6FF3D" stroke-width="2" />
+  <text
+    x="50%"
+    y="54%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    font-family="monospace"
+    font-weight="700"
+    font-size="26"
+    fill="#C6FF3D"
+  >SR</text>
+</svg>

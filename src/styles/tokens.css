@@ -1,0 +1,84 @@
+:root,
+[data-theme='dark-lime'] {
+  --bg: #0a0a0b;
+  --surface: #121215;
+  --surface-elevated: #18181c;
+  --text: #edeae3;
+  --text-muted: #8e8c84;
+  --accent: #c6ff3d;
+  --accent-rgb: 198, 255, 61;
+  --accent-fg: #0a0a0b;
+  --secondary: #4e5446;
+  --border: rgba(237, 234, 227, 0.13);
+  --border-strong: rgba(237, 234, 227, 0.28);
+  --dot-color: rgba(237, 234, 227, 0.08);
+  --dot-active: rgba(198, 255, 61, 0.28);
+  --danger: #ff4d4d;
+  --success: #3dff8b;
+  color-scheme: dark;
+}
+
+[data-theme='dark-orange'] {
+  --bg: #0a0a0b;
+  --surface: #121214;
+  --surface-elevated: #1a1817;
+  --text: #edeae3;
+  --text-muted: #8e8c84;
+  --accent: #ff5a1f;
+  --accent-rgb: 255, 90, 31;
+  --accent-fg: #0a0a0b;
+  --secondary: #5c463d;
+  --border: rgba(237, 234, 227, 0.13);
+  --border-strong: rgba(237, 234, 227, 0.28);
+  --dot-color: rgba(237, 234, 227, 0.08);
+  --dot-active: rgba(255, 90, 31, 0.28);
+  --danger: #ff4d4d;
+  --success: #3dff8b;
+  color-scheme: dark;
+}
+
+[data-theme='light-paper'] {
+  --bg: #f4f1ea;
+  --surface: #eae5da;
+  --surface-elevated: #e0dad0;
+  --text: #121214;
+  --text-muted: #58554d;
+  --accent: #c43b0c;
+  --accent-rgb: 196, 59, 12;
+  --accent-fg: #f4f1ea;
+  --secondary: #757066;
+  --border: rgba(18, 18, 20, 0.14);
+  --border-strong: rgba(18, 18, 20, 0.32);
+  --dot-color: rgba(18, 18, 20, 0.08);
+  --dot-active: rgba(196, 59, 12, 0.28);
+  --danger: #b91c1c;
+  --success: #15803d;
+  color-scheme: light;
+}
+
+[data-theme='dev-green'] {
+  --bg: #040a06;
+  --surface: #08130c;
+  --surface-elevated: #0d1d13;
+  --text: #d4f7dc;
+  --text-muted: #629e72;
+  --accent: #00ff66;
+  --accent-rgb: 0, 255, 102;
+  --accent-fg: #040a06;
+  --secondary: #1e462b;
+  --border: rgba(0, 255, 102, 0.2);
+  --border-strong: rgba(0, 255, 102, 0.45);
+  --dot-color: rgba(0, 255, 102, 0.09);
+  --dot-active: rgba(0, 255, 102, 0.35);
+  --danger: #ff5555;
+  --success: #00ff66;
+  color-scheme: dark;
+}
+
+:root {
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --cursor-x: 50vw;
+  --cursor-y: 50vh;
+}

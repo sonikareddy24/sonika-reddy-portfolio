@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0B" />
+  <rect x="32" y="32" width="1136" height="566" fill="none" stroke="rgba(237,234,227,0.16)" stroke-width="1" />
+  <text x="80" y="120" font-family="monospace" font-size="22" fill="#C6FF3D">00 / PERSONAL OS — PORTFOLIO</text>
+  <text x="80" y="290" font-family="sans-serif" font-weight="700" font-size="92" fill="#EDEAE3">SONIKA REDDY</text>
+  <text x="80" y="360" font-family="monospace" font-size="28" fill="#8E8C84">Software Engineer | AI/ML | Full-Stack | Systems</text>
+  <text x="80" y="520" font-family="monospace" font-size="24" fill="#C6FF3D">"AI proposes. Deterministic code decides."</text>
+</svg>
